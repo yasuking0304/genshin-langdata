@@ -121,6 +121,18 @@ export const tags = {
       "zh-TW": "關於坎瑞亞的詞語的英語和日語翻譯"
     }
   },
+  "celestia": {
+    "en": "Celestia",
+    "ja": "天空の島 / セレスティア",
+    "zh-CN": "天空岛",
+    "zh-TW": "天空島",
+    "title": {
+      "en": "Chinese & Japanese translations for words related to Celestia",
+      "ja": "天空の島、或いはセレスティアに関する言葉の英語・中国語表記一覧",
+      "zh-CN": "关于天空岛的词语的英语和日语翻译",
+      "zh-TW": "關於天空島的詞語的英語和日語翻譯"
+    }
+  },
   "character-main": {
     "en": "Character (Playable)",
     "ja": "キャラ (プレイアブル)",
@@ -383,6 +395,18 @@ export const tags = {
       "ja": "原神の月下見聞の英語・中国語表記一覧",
       "zh-CN": "原神中的月下纪闻的英语和日语翻译",
       "zh-TW": "原神中的月下見聞的英語和日語翻譯"
+    }
+  },
+  "quest-meeting-point": {
+    "en": "Meeting Point Chronicles",
+    "ja": "集いの場・紀事",
+    "zh-CN": "聚所纪事",
+    "zh-TW": "聚所紀事",
+    "title": {
+      "en": "Chinese & Japanese translations for the Meeting Point Chronicles in Genshin Impact",
+      "ja": "原神の集いの場・紀事の英語・中国語表記一覧",
+      "zh-CN": "原神中的聚所纪事的英语和日语翻译",
+      "zh-TW": "原神中的聚所紀事的英語和日語翻譯"
     }
   },
   "item": {
