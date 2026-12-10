@@ -1116,7 +1116,7 @@ export default [
     notesEn: "Brevet Commander of the Ninth Company, a Fatui company got lost in The Chasm.",
     notesZh: "被困在层岩巨渊的愚人众第九连队的临时连长。",
     notesZhTW: "被困在層岩巨淵的愚人眾第九連隊的臨時連長。",
-    tags: [ "liyue", "fatui", "character-sub" ],
+    tags: [ "liyue", "fatui", "snezhnaya", "character-sub" ],
   },
   {
     en: "Antoha",
@@ -1127,7 +1127,7 @@ export default [
     notesEn: "Anton Melnikov's nickname.",
     notesZh: "安东·梅利尼科夫的昵称。",
     notesZhTW: "安東·梅利尼科夫的暱稱。",
-    tags: [ "liyue", "fatui", "character-sub" ],
+    tags: [ "liyue", "fatui", "snezhnaya", "character-sub" ],
   },
   {
     en: "Ninth Company Brevet Commander",
@@ -1138,7 +1138,7 @@ export default [
     notesEn: "Anton Melnikov's title.",
     notesZh: "安东·梅利尼科夫的头衔。",
     notesZhTW: "安東·梅利尼科夫的頭銜。",
-    tags: [ "liyue", "fatui", "title" ],
+    tags: [ "liyue", "fatui", "snezhnaya", "title" ],
   },
   {
     en: "Temur",
@@ -1149,7 +1149,7 @@ export default [
     notesEn: "A member of the Ninth Company, a Fatui company got lost in The Chasm.",
     notesZh: "被困在层岩巨渊的愚人众第九连队的队员。",
     notesZhTW: "被困在層岩巨淵的愚人眾第九連隊的隊員。",
-    tags: [ "liyue", "fatui", "character-sub" ],
+    tags: [ "liyue", "fatui", "snezhnaya", "character-sub" ],
   },
   {
     en: "Danila",
@@ -1160,7 +1160,7 @@ export default [
     notesEn: "A member of the Ninth Company, a Fatui company got lost in The Chasm.",
     notesZh: "被困在层岩巨渊的愚人众第九连队的队员。",
     notesZhTW: "被困在層岩巨淵的愚人眾第九連隊的隊員。",
-    tags: [ "liyue", "fatui", "character-sub" ],
+    tags: [ "liyue", "fatui", "snezhnaya", "character-sub" ],
   },
   {
     en: "Radomir",
@@ -1171,7 +1171,7 @@ export default [
     notesEn: "A member of the Ninth Company, a Fatui company got lost in The Chasm.",
     notesZh: "被困在层岩巨渊的愚人众第九连队的队员。",
     notesZhTW: "被困在層岩巨淵的愚人眾第九連隊的隊員。",
-    tags: [ "liyue", "fatui", "character-sub" ],
+    tags: [ "liyue", "fatui", "snezhnaya", "character-sub" ],
   },
   {
     en: "Yanbo",
@@ -1603,12 +1603,17 @@ export default [
     notes: "璃月港にいる人物。占い師",
   },
   {
-    en: "Nadia",
+    en: "Nadia(Fatui)",
     ja: "ナディヤ",
     zhCN: "娜蒂亚",
     zhTW: "娜蒂亞",
     tags: [ "liyue", "fatui", "snezhnaya", "character-sub" ],
-    notes: "璃月港にいる人物。「北国銀行」夜勤の守衛",
+    notesEn: "The original title does not have (Fatui). Added due to constraints of key generation.",
+    notes: "璃月港にいる人物。「北国銀行」夜勤の守衛。英語の原題には (Fatui) はついていません。システム制約によりキーを重複させないための処置です。",
+    notesZh: "。原英文标题不包括（Fatui）。这是为了防止由于系统限制而出现重复密钥的措施。",
+    notesZhTW: "原英文標題不包括（Fatui）。這是為了防止由於系統限制而出現重複密鑰的措施。"
+
+
   },
   {
     en: "Vlad",
@@ -2089,6 +2094,48 @@ export default [
     tags: [ "liyue", "character-sub" ],
     notes: "帰離原にいる人物。千岩軍",
   },
-
+  {
+    en: "Wenxun",
+    ja: "文尋",
+    zhCN: "文寻",
+    zhTW: "文尋",
+    tags: [ "liyue", "character-sub" ],
+    notes: "遺瓏埠にいる人物",
+  },
+  {
+    en: "Yaolu",
+    ja: "瑶露",
+    zhCN: "瑶露",
+    zhTW: "瑤露",
+    pronunciationJa: "ようろ",
+    tags: [ "liyue", "character-sub" ],
+    notes: "遺瓏埠にいる人物",
+  },
+  {
+    en: "Quezhi",
+    ja: "却之",
+    zhCN: "却之",
+    zhTW: "卻之",
+    tags: [ "liyue", "character-sub" ],
+    notes: "遺瓏埠にいる「九略茶館」の店員",
+  },
+  {
+    en: "Jiewu",
+    ja: "捷悟",
+    zhCN: "捷悟",
+    zhTW: "捷悟",
+    pronunciationJa: "しょうご",
+    tags: [ "liyue", "character-sub" ],
+    notes: "遺瓏埠にいる人物",
+  },
+  {
+    en: "Dip Yeuk",
+    ja: "迭躍",
+    zhCN: "迭跃",
+    zhTW: "迭躍",
+    pronunciationJa: "てつよく",
+    tags: [ "liyue", "character-sub" ],
+    notes: "遺瓏埠にいる人物",
+  },
 
 ] as const satisfies SourceWord[];

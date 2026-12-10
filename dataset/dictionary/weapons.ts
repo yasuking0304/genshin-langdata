@@ -359,6 +359,13 @@ export default [
     pronunciationJa: "せいひつのふえ",
     tags: [ "weapon", "sword" ],
   },
+  {
+    en: "Emberwell",
+    ja: "導炎の源",
+    zhCN: "引火之源",
+    zhTW: "引火之源",
+    tags: [ "weapon", "sword" ],
+  },
   // ★5
   {
     en: "Aquila Favonia",
@@ -510,6 +517,30 @@ export default [
     zhCN: "朏魄含光",
     zhTW: "朏魄含光",
     pronunciationJa: "みかづきのがんこう",
+    tags: [ "weapon", "sword" ],
+  },
+  {
+    en: "Whitelake Frostfeather",
+    ja: "白銀の湖を舞う翼",
+    zhCN: "白湖冬羽",
+    zhTW: "白湖冬羽",
+    pronunciationJa: "はくぎんのみずうみをまうつばさ",
+    tags: [ "weapon", "sword" ],
+  },
+  {
+    en: "Exaiphanes Blade",
+    ja: "星鋒の剣",
+    zhCN: "星锋剑",
+    zhTW: "星鋒劍",
+    pronunciationJa: "せいほうのけん",
+    tags: [ "weapon", "sword" ],
+  },
+  {
+    en: "Beyond the Chrysalis",
+    ja: "蝶の羽化",
+    zhCN: "蝶变",
+    zhTW: "蝶變",
+    pronunciationJa: "ちょうのうか",
     tags: [ "weapon", "sword" ],
   },
 
@@ -799,6 +830,14 @@ export default [
     notes: "v6.6(LunaVII) 期間限定イベント「空想の友と巡る旅」報酬。両手剣武器を「スーパーアルティメット覇王魔剣」に似た見た目に変えるアイテム",
     notesZh: "v6.6(LunaVII) 限时活动「幻友绮旅」奖励",
     tags: [ "weapon", "claymore", "event" ],
+  },
+  {
+    en: "Blade of Atonement",
+    ja: "救済の剣",
+    zhCN: "救赎之斩",
+    zhTW: "救贖之斬",
+    pronunciationJa: "きゅうさいのけん",
+    tags: [ "weapon", "claymore" ],
   },
   // ★5
   {
@@ -1156,6 +1195,14 @@ export default [
     zhCN: "掘金之锹",
     zhTW: "掘金之鍬",
     pronunciationJa: "きんぼりのシャベル",  // TODO Need Check
+    tags: [ "weapon", "polearm" ],
+  },
+  {
+    en: "Song of the Vigil",
+    ja: "遠望の歌",
+    zhCN: "戍望谣歌",
+    zhTW: "戍望謠歌",
+    pronunciationJa: "えんぼうのうた",
     tags: [ "weapon", "polearm" ],
   },
   // ★5
@@ -1605,6 +1652,14 @@ export default [
     notesZh: "v6.2(LunaIII) 限时活动「炽魂斗士的雪界之旅」奖励",
     tags: [ "weapon", "bow" ],
   },
+  {
+    en: "Covenant of Frost and Snow",
+    ja: "霜雪の契",
+    zhCN: "霜雪誓约",
+    zhTW: "霜雪誓約",
+    pronunciationJa: "そうせつのちぎり",
+    tags: [ "weapon", "bow" ],
+  },
   // ★5
   {
     en: "Skyward Harp",
@@ -1728,7 +1783,6 @@ export default [
   //
   // Catalysts
   //
-
   // ★1
   {
     en: "Apprentice's Notes",
@@ -2015,6 +2069,14 @@ export default [
     notesZh: "v6.4(LunaV) 限时活动「捕风的归客」奖励",
     tags: [ "weapon", "catalyst", "event" ],
   },
+  {
+    en: "Echoes of the Heart",
+    ja: "胸中の谺",
+    zhCN: "寸心余响",
+    zhTW: "寸心餘響",
+    pronunciationJa: "きょうちゅうのこだま",
+    tags: [ "weapon", "catalyst" ],
+  },
   // ★5
   {
     en: "Skyward Atlas",
@@ -2175,6 +2237,14 @@ export default [
     zhCN: "尘光七谕",
     zhTW: "塵光七諭",
     pronunciationJa: "ちりとひかりのななつのせいやく",
+    tags: [ "weapon", "catalyst" ],
+  },
+  {
+    en: "Hymn of the Maelstrom",
+    ja: "旋流の讃美歌",
+    zhCN: "漩流颂歌",
+    zhTW: "漩流頌歌",
+    pronunciationJa: "せんりゅうのさんびか",
     tags: [ "weapon", "catalyst" ],
   },
 ] as const satisfies SourceWord[];
